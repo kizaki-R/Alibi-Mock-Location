@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Dark obsidian rounded squircle background -->
+    <path android:pathData="M116,0 L396,0 A116,116 0 0,1 512,116 L512,396 A116,116 0 0,1 396,512 L116,512 A116,116 0 0,1 0,396 L0,116 A116,116 0 0,1 116,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="512"
+                android:endY="512"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF181C21" android:offset="0" />
+                <item android:color="#FF0A0D10" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle inner border -->
+    <path
+        android:pathData="M116,4 L396,4 A112,112 0 0,1 508,116 L508,396 A112,112 0 0,1 396,508 L116,508 A112,112 0 0,1 4,396 L4,116 A112,112 0 0,1 116,4 Z"
+        android:strokeAlpha="0.14"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6" />
+
+    <!-- Upper capsule half (silver gradient, evenOdd) -->
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M218.75,196.12 L285.21,129.65 A80,80 0 0 1 398.35,242.79 L331.88,309.25 Z M299.05,198.95 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="264"
+                android:endY="433.71"
+                android:startX="264"
+                android:startY="94.29"
+                android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0" />
+                <item android:color="#FF94A3B8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lower capsule outline (silver gradient) -->
+    <path
+        android:pathData="M203.90,235.01 L292.99,324.10 L230.77,386.33 A63,63 0 0 1 141.67,297.23 Z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="34">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="264"
+                android:endY="433.71"
+                android:startX="264"
+                android:startY="94.29"
+                android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0" />
+                <item android:color="#FF94A3B8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Emerald core dot inside capsule -->
+    <path
+        android:fillColor="#FF5EF7C0"
+        android:pathData="M314.05,198.95 a15,15 0 1 0 30,0 a15,15 0 1 0 -30,0 Z" />
+
+    <!-- Satellite dot (accent gradient) -->
+    <path android:pathData="M114.00,138.00 a24,24 0 1 0 48,0 a24,24 0 1 0 -48,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="390"
+                android:endY="390"
+                android:startX="150"
+                android:startY="120"
+                android:type="linear">
+                <item android:color="#FF5EF7C0" android:offset="0" />
+                <item android:color="#FF1FBFE8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Signal arc (accent gradient) -->
+    <path
+        android:pathData="M191.79,142.71 A54,54 0 0 1 142.71,191.79"
+        android:strokeLineCap="round"
+        android:strokeWidth="18">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="390"
+                android:endY="390"
+                android:startX="150"
+                android:startY="120"
+                android:type="linear">
+                <item android:color="#FF5EF7C0" android:offset="0" />
+                <item android:color="#FF1FBFE8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

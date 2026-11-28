@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alibi Mock Location</string>
+    <string name="app_subtitle">每一次模拟定位，全都无懈可击般隐匿。</string>
+    <string name="xposed_description">对勾选的目标应用隐藏模拟定位标记（isMock）、系统模拟设置与 AppOps、模拟权限扫描，并可选隐藏开发者选项。</string>
+
+    <!-- Language Switcher -->
+    <string name="language_button_desc">切换显示语言</string>
+    <string name="language_option_system">跟随系统</string>
+    <string name="language_option_zh_tw">繁體中文</string>
+    <string name="language_option_zh_cn">简体中文</string>
+    <string name="language_option_en">English</string>
+    <string name="language_badge_system">Auto</string>
+    <string name="language_badge_zh_tw">繁</string>
+    <string name="language_badge_zh_cn">简</string>
+    <string name="language_badge_en">EN</string>
+
+    <!-- Hero Status -->
+    <string name="status_active">模块已激活</string>
+    <string name="status_inactive">模块未激活</string>
+    <string name="status_pill_inactive">API 101+ 未连接</string>
+    <string name="status_active_detail">XposedService 已连接。在 LSPosed 中勾选目标应用即可生效，下方开关会通过 RemotePreferences 实时同步。</string>
+    <string name="status_inactive_detail">请在支持 Modern Xposed API 101+ 的 LSPosed 管理器中启用本模块，勾选需要隐藏痕迹的目标应用后重启该应用。</string>
+
+    <!-- Sections -->
+    <string name="section_protection">反检测拦截</string>
+    <string name="section_diagnostics">诊断</string>
+    <string name="section_self_check">内置自检状态</string>
+
+    <!-- Protection Switches -->
+    <string name="info_hint_desc">查看说明</string>
+
+    <string name="pref_hide_mock_location_title">隐藏模拟定位标记</string>
+    <string name="pref_hide_mock_location_summary">强制 Location.isMock() 与 isFromMockProvider() 返回 false，并清理 extras 中的模拟字段。</string>
+
+    <string name="pref_hide_mock_settings_title">隐藏模拟设置与 AppOps</string>
+    <string name="pref_hide_mock_settings_summary">将 Settings.Secure 的 mock_location 伪装为 0，并将 AppOps 模拟权限查询返回未授权。</string>
+
+    <string name="pref_hide_mock_packages_title">隐藏模拟权限扫描</string>
+    <string name="pref_hide_mock_packages_summary">从 PackageManager 查询结果移除 ACCESS_MOCK_LOCATION，防止应用扫描已安装的模拟定位工具。</string>
+
+    <string name="pref_hide_dev_options_title">隐藏开发者选项与 ADB</string>
+    <string name="pref_hide_dev_options_summary">向严格检测的应用将开发者选项及 USB/无线调试状态回报为 0。</string>
+    <string name="badge_optional">可选</string>
+
+    <!-- Diagnostics -->
+    <string name="pref_verbose_logging_title">详细调试日志</string>
+    <string name="pref_verbose_logging_summary">以标签 AlibiML 输出拦截记录至 LSPosed 日志与 logcat，便于验证。</string>
+
+    <!-- Built-in Self-Check -->
+    <string name="self_check_refresh">重新检测</string>
+    <string name="self_check_refresh_desc">重新运行自检</string>
+    <string name="check_label_scope">LSPosed 作用域</string>
+    <string name="check_scope_disconnected">未连接</string>
+    <string name="check_scope_empty">未勾选目标应用</string>
+    <string name="check_scope_active_format">保护中 · %1$d 个应用</string>
+    <string name="check_scope_more_format">%1$s 等共 %2$d 个</string>
+    <string name="check_label_mock_app">当前模拟定位应用</string>
+    <string name="check_mock_app_none">未检测到</string>
+    <string name="check_mock_app_evaded">已躲避</string>
+    <string name="check_mock_app_partial">未完全躲避</string>
+    <string name="check_mock_app_exposed">尚未保护</string>
+    <string name="check_mock_app_in_scope">误勾模拟器！</string>
+    <string name="check_label_settings_mock">Settings.Secure (mock_location)</string>
+    <string name="check_label_appops_mock">AppOps (android:mock_location)</string>
+    <string name="check_label_dev_options">开发者选项 / ADB 状态</string>
+    <string name="check_state_clean">干净 (0)</string>
+    <string name="check_state_detected">检测到 (1)</string>
+    <string name="check_state_denied">未授权</string>
+    <string name="check_state_allowed">已允许</string>
+    <string name="check_state_dev_off">已关闭</string>
+    <string name="check_state_dev_on">已开启</string>
+    <string name="self_check_hint">此处显示本机未拦截的原始系统状态（模块不会 Hook 自己）。上方开关仅作用于“LSPosed 作用域”中勾选的目标应用，勾选后请强停并重开目标应用。</string>
+
+    <!-- Sister Companion Card -->
+    <string name="section_companion">搭配模块</string>
+    <string name="sister_placebo_title">Placebo Location Accuracy</string>
+    <string name="sister_placebo_badge_recommended">推荐搭配</string>
+    <string name="sister_placebo_badge_installed">已安装</string>
+    <string name="sister_placebo_summary_install">让“定位精确度”功能失效，避免网络定位把坐标拉回真实位置。</string>
+    <string name="sister_placebo_summary_installed">双模块已就位：让“定位精确度”失效，同时隐藏模拟定位痕迹。</string>
+    <string name="sister_placebo_action_get">获取</string>
+    <string name="sister_placebo_action_open">打开</string>
+
+    <!-- Footer & Errors -->
+    <string name="footer_github_label">GitHub</string>
+    <string name="footer_github_desc">打开 GitHub 项目主页</string>
+    <string name="footer_author_label">作者 · kizaki-R</string>
+    <string name="footer_author_desc">打开作者 GitHub 个人主页</string>
+    <string name="footer_version_format">v%1$s</string>
+    <string name="prefs_error_world_readable">无法访问 LSPosed 共享偏好设置；请先在 LSPosed 中启用本模块并重新打开应用。</string>
+</resources>

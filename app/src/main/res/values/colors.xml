@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surfaces (Cool Sea-Mist Light) -->
+    <color name="surface_canvas">#F1F6F8</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_card_stroke">#DCE7EC</color>
+    <color name="surface_chip">#EBF2F5</color>
+    <color name="surface_chip_stroke">#CFE0E7</color>
+    <color name="inset_panel_bg">#F4F8FA</color>
+    <color name="divider_subtle">#E7F0F4</color>
+
+    <!-- Brand & Accents (Deep Ocean Petrol Teal #17586B + Signal Dot #FF4D5E) -->
+    <color name="brand_primary">#17586B</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#D6EEF4</color>
+    <color name="brand_on_primary_container">#08222E</color>
+    <color name="brand_secondary">#476470</color>
+    <color name="brand_secondary_container">#DCE9EE</color>
+    <color name="brand_on_secondary_container">#142E39</color>
+    <color name="brand_accent_dot">#FF4D5E</color>
+
+    <!-- Custom Switch Tints -->
+    <color name="switch_track_unchecked">#D2E1E8</color>
+    <color name="switch_track_disabled_checked">#A9CCD6</color>
+    <color name="switch_track_disabled_unchecked">#E4EDF1</color>
+    <color name="switch_thumb_unchecked">#5F7A86</color>
+    <color name="switch_thumb_disabled">#A5BAC4</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#0B1D26</color>
+    <color name="text_secondary">#4B626E</color>
+    <color name="text_tertiary">#718995</color>
+
+    <!-- Optional Tag -->
+    <color name="optional_tag_bg">#FEF3C7</color>
+    <color name="optional_tag_text">#92400E</color>
+
+    <!-- Hero Status: Active (Calm Emerald) -->
+    <color name="status_active_bg_start">#E6F7F0</color>
+    <color name="status_active_bg_end">#D1EFE2</color>
+    <color name="status_active_stroke">#A0DFC3</color>
+    <color name="status_active_icon_bg">#0F8B62</color>
+    <color name="status_active_icon_tint">#FFFFFF</color>
+    <color name="status_active_pill_bg">#C0EBDA</color>
+    <color name="status_active_pill_text">#07583D</color>
+    <color name="status_active_title">#06432F</color>
+    <color name="status_active_detail">#1E5F49</color>
+
+    <!-- Hero Status: Inactive (Soft Coral Crimson) -->
+    <color name="status_inactive_bg_start">#FFF5F6</color>
+    <color name="status_inactive_bg_end">#FCE6E8</color>
+    <color name="status_inactive_stroke">#F5C2C8</color>
+    <color name="status_inactive_icon_bg">#D93848</color>
+    <color name="status_inactive_icon_tint">#FFFFFF</color>
+    <color name="status_inactive_pill_bg">#FAD4D8</color>
+    <color name="status_inactive_pill_text">#8F1F2B</color>
+    <color name="status_inactive_title">#6F1620</color>
+    <color name="status_inactive_detail">#8A323B</color>
+
+    <!-- Feature Icon Tonal Badges -->
+    <color name="badge_location_bg">#FDECEF</color>
+    <color name="badge_location_fg">#D93848</color>
+
+    <color name="badge_settings_bg">#D8EFF4</color>
+    <color name="badge_settings_fg">#17586B</color>
+
+    <color name="badge_package_bg">#E2EEF7</color>
+    <color name="badge_package_fg">#1B5A7E</color>
+
+    <color name="badge_dev_bg">#FEF3C7</color>
+    <color name="badge_dev_fg">#B45309</color>
+
+    <color name="badge_log_bg">#EBF1F4</color>
+    <color name="badge_log_fg">#475E6B</color>
+
+    <!-- Self-Check Status Pills -->
+    <color name="check_ok_bg">#DEF5EB</color>
+    <color name="check_ok_text">#0A5D42</color>
+    <color name="check_ok_dot">#10B981</color>
+    <color name="check_warn_bg">#FEF2C5</color>
+    <color name="check_warn_text">#92400E</color>
+    <color name="check_warn_dot">#F59E0B</color>
+    <color name="check_neutral_bg">#EAF1F4</color>
+    <color name="check_neutral_text">#445C68</color>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 512 單位的設計座標對應中央 72dp -->
+    <group
+        android:translateX="18"
+        android:translateY="18"
+        android:scaleX="0.140625"
+        android:scaleY="0.140625">
+        <path
+            android:pathData="M242.48,101.53 L242.48,184.41 A37.44,37.44 0 0 0 242.48,254.23 L242.48,419.50 L155.85,282.77 A118.56,118.56 0 0 1 242.48,101.53 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear"
+                    android:startX="256" android:startY="110"
+                    android:endX="256" android:endY="450"
+                    android:startColor="#FFFFFF" android:endColor="#94A3B8" />
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M286.16,121.96 A101.92,101.92 0 0 1 342.09,273.87 L286.16,362.15 L286.16,264.21 A54.08,54.08 0 0 0 286.16,174.43 Z"
+            android:strokeWidth="32"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear"
+                    android:startX="256" android:startY="110"
+                    android:endX="256" android:endY="450"
+                    android:startColor="#FFFFFF" android:endColor="#94A3B8" />
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M236.00,219.32 a20,20 0 1 0 40,0 a20,20 0 1 0 -40,0 Z"
+            android:fillColor="#FFFF4D5E" />
+    </group>
+</vector>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alibi Mock Location</string>
+    <string name="app_subtitle">Every mock location needs an airtight alibi.</string>
+    <string name="xposed_description">Hides mock location flags, Settings/AppOps mock state, mock permission scans, and optional Developer Options from selected target apps.</string>
+
+    <!-- Language Switcher -->
+    <string name="language_button_desc">Switch language</string>
+    <string name="language_option_system">Follow System</string>
+    <string name="language_option_zh_tw">繁體中文</string>
+    <string name="language_option_zh_cn">简体中文</string>
+    <string name="language_option_en">English</string>
+    <string name="language_badge_system">Auto</string>
+    <string name="language_badge_zh_tw">繁</string>
+    <string name="language_badge_zh_cn">简</string>
+    <string name="language_badge_en">EN</string>
+
+    <!-- Hero Status -->
+    <string name="status_active">Module Active</string>
+    <string name="status_inactive">Module Not Active</string>
+    <string name="status_pill_inactive">API 101+ Disconnected</string>
+    <string name="status_active_detail">XposedService connected. Select target apps in LSPosed Manager; switch changes sync live via RemotePreferences.</string>
+    <string name="status_inactive_detail">Enable this module in LSPosed Manager (Modern Xposed API 101+), select the target apps to hide mock traces from, then restart those apps.</string>
+
+    <!-- Sections -->
+    <string name="section_protection">Anti-Detection</string>
+    <string name="section_diagnostics">Diagnostics</string>
+    <string name="section_self_check">Built-in Self-Check</string>
+
+    <!-- Protection Switches -->
+    <string name="info_hint_desc">Details</string>
+
+    <string name="pref_hide_mock_location_title">Hide Mock Location Flag</string>
+    <string name="pref_hide_mock_location_summary">Force Location.isMock() and isFromMockProvider() to return false and strip mock extras.</string>
+
+    <string name="pref_hide_mock_settings_title">Hide Settings &amp; AppOps</string>
+    <string name="pref_hide_mock_settings_summary">Spoof Settings.Secure mock_location to 0 and AppOps mock_location checks as denied.</string>
+
+    <string name="pref_hide_mock_packages_title">Hide Mock Permission Scans</string>
+    <string name="pref_hide_mock_packages_summary">Strip ACCESS_MOCK_LOCATION from PackageManager queries so installed mock apps stay hidden.</string>
+
+    <string name="pref_hide_dev_options_title">Hide Developer Options</string>
+    <string name="pref_hide_dev_options_summary">Report development_settings_enabled and ADB flags as 0 to strict target apps.</string>
+    <string name="badge_optional">Optional</string>
+
+    <!-- Diagnostics -->
+    <string name="pref_verbose_logging_title">Verbose Debug Logging</string>
+    <string name="pref_verbose_logging_summary">Write intercepted events under tag AlibiML for LSPosed logs and adb logcat verification.</string>
+
+    <!-- Built-in Self-Check -->
+    <string name="self_check_refresh">Recheck</string>
+    <string name="self_check_refresh_desc">Re-run self-check</string>
+    <string name="check_label_scope">LSPosed Target Scope</string>
+    <string name="check_scope_disconnected">Disconnected</string>
+    <string name="check_scope_empty">No target apps</string>
+    <string name="check_scope_active_format">Protecting · %1$d apps</string>
+    <string name="check_scope_more_format">%1$s +%2$d more</string>
+    <string name="check_label_mock_app">Mock Location App</string>
+    <string name="check_mock_app_none">None installed</string>
+    <string name="check_mock_app_evaded">Evaded</string>
+    <string name="check_mock_app_partial">Partial shield</string>
+    <string name="check_mock_app_exposed">Not evaded</string>
+    <string name="check_mock_app_in_scope">Do not hook mock app!</string>
+    <string name="check_label_settings_mock">Settings.Secure (mock_location)</string>
+    <string name="check_label_appops_mock">AppOps (android:mock_location)</string>
+    <string name="check_label_dev_options">Developer Options / ADB</string>
+    <string name="check_state_clean">Clean (0)</string>
+    <string name="check_state_detected">Detected (1)</string>
+    <string name="check_state_denied">Denied</string>
+    <string name="check_state_allowed">Allowed</string>
+    <string name="check_state_dev_off">Off</string>
+    <string name="check_state_dev_on">Enabled</string>
+    <string name="self_check_hint">Probes reflect raw system state inside this app. Protection switches take effect inside the target apps listed in LSPosed Target Scope above (force-stop &amp; reopen target apps after enabling).</string>
+
+    <!-- Sister Companion Card -->
+    <string name="section_companion">Companion Module</string>
+    <string name="sister_placebo_title">Placebo Location Accuracy</string>
+    <string name="sister_placebo_badge_recommended">Recommended</string>
+    <string name="sister_placebo_badge_installed">Installed</string>
+    <string name="sister_placebo_summary_install">Makes Location Accuracy ineffective, so network positioning cannot pull you back to your real location.</string>
+    <string name="sister_placebo_summary_installed">Both modules in place: Location Accuracy neutralized, mock traces hidden.</string>
+    <string name="sister_placebo_action_get">GitHub</string>
+    <string name="sister_placebo_action_open">Open</string>
+
+    <!-- Footer & Errors -->
+    <string name="footer_github_label">GitHub</string>
+    <string name="footer_github_desc">Open GitHub repository</string>
+    <string name="footer_author_label">By kizaki-R</string>
+    <string name="footer_author_desc">Open author profile on GitHub</string>
+    <string name="footer_version_format">v%1$s</string>
+    <string name="prefs_error_world_readable">LSPosed shared prefs unavailable; enable the module in LSPosed and reopen the app.</string>
+</resources>
