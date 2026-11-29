@@ -38,7 +38,7 @@ Each toggle in the app operates independently and syncs live via `RemotePreferen
 
 ## Installation
 
-1. Install the APK (`com.kizakiworks.alibimocklocation`).
+1. Download the signed APK (`Alibi-Mock-Location-v*.apk`) from the [Latest Release](https://github.com/kizaki-R/Alibi-Mock-Location/releases/latest) and install it (`com.kizakiworks.alibimocklocation`).
 2. Open your LSPosed Manager and enable **Alibi Mock Location**.
 3. Select **only the target apps** from which you want to hide mock location traces.
    - Do **not** select your mock location provider app.

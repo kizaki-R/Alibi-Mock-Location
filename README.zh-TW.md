@@ -38,7 +38,7 @@ App 內每個開關皆獨立運作，透過 `RemotePreferences` 即時同步，�
 
 ## 安裝方式
 
-1. 安裝 APK（`com.kizakiworks.alibimocklocation`）。
+1. 前往 [Releases 最新版本](https://github.com/kizaki-R/Alibi-Mock-Location/releases/latest) 直接下載已簽章的 APK（`Alibi-Mock-Location-v*.apk`）並安裝（`com.kizakiworks.alibimocklocation`）。
 2. 開啟 LSPosed Manager，啟用 **Alibi Mock Location**。
 3. **只勾選需要隱藏模擬定位痕跡的目標 App**：
    - **不要**勾選模擬定位 App 本身。
